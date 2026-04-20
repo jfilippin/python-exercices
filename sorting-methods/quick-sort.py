@@ -1,16 +1,19 @@
-data = [24, 12, 55, 57, 39, 25, 15, 34, 48, 62, 69, 40]
-print (f"Lista a ser organizada por Quick Sort \n{data}")
+import random
+quickList = [random.randint(0, 100) for _ in range(20)]
 
-def quick_sort(data):
-    if len(data) <=1:
-        return data    
+print (f"Lista a ser organizada por Quick Sort \n{quickList}")
+
+def quick_sort(quickList):
+    if len(quickList) <=1:
+        return quickList    
     
-    pivot = data[len(data)//2]
+    pivot = quickList[len(quickList)//2]
 
-    left = [x for x in data if x < pivot]  
-    center = [x for x in data if x == pivot]
-    right = [x for x in data if x > pivot]
+    left = [x for x in quickList if x < pivot]  
+    center = [x for x in quickList if x == pivot]
+    right = [x for x in quickList if x > pivot]
 
     return quick_sort(left) + center + quick_sort(right)
 
-print (f"Lista organizada por Quick Sort \n{quick_sort(data)}")
+organizedList = quick_sort(quickList)
+print (f"Lista organizada por Quick Sort \n{organizedList}")

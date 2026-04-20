@@ -1,5 +1,6 @@
 import random
 selecList = [random.randint(0, 100) for _ in range(20)]
+
 print(f"Lista à ser organizada: \n{selecList}")
 
 def selection_sort(selecList):
@@ -16,6 +17,7 @@ def selection_sort(selecList):
     
         selecList[e], selecList[lowestIndex] = selecList[lowestIndex], selecList[e]
         
-    return print(f"Lista organizada por Selection Sort: \n{selecList}")
+    return selecList
     
-selection_sort(selecList)
+organizedList = selection_sort(selecList)
+print(f"Lista organizada por Selection Sort: \n{organizedList}")
