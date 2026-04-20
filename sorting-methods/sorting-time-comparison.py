@@ -44,10 +44,28 @@ def selection_sort(selecList):
         
     return selecList
 
-testList = [random.randint(0, 10000) for _ in range(3000)]
+def insertion_sort(insertList):
+    if len(insertList) <= 1:
+        return insertList
+
+    lenList = len(insertList)
+    
+    for i in range(1, lenList):
+        key = insertList[i]
+        j = i - 1
+
+        while j >= 0 and insertList[j] > key:
+            insertList[j+1] = insertList[j]
+            j -= 1
+        insertList[j+1] = key
+       
+    return insertList
+
+testList = [random.randint(0, 10000) for _ in range(10000)]
 bubbleList = testList.copy()
 quickList = testList.copy()
 selecList = testList.copy()
+insertList = testList.copy()
 
 start_b = time.perf_counter()
 bubble_sort(bubbleList)
@@ -61,6 +79,11 @@ start_s = time.perf_counter()
 selection_sort(selecList)
 end_s = time.perf_counter()
 
+start_i = time.perf_counter()
+insertion_sort(insertList)
+end_i = time.perf_counter()
+
 print(f"Bubble Sort: {end_b - start_b:.5f} seg")
 print(f"Quick Sort {end_q - start_q:.5f} seg")
 print(f"Selection Sort: {end_s - start_s:.5f} seg")
+print(f"Insertion Sort: {end_i - start_i:.5f} seg")

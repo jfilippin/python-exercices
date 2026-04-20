@@ -1,7 +1,7 @@
 import random
 quickList = [random.randint(0, 100) for _ in range(20)]
 
-print (f"Lista a ser organizada por Quick Sort \n{quickList}")
+print (f"List to be sorted: \n{quickList}")
 
 def quick_sort(quickList):
     if len(quickList) <=1:
@@ -16,4 +16,4 @@ def quick_sort(quickList):
     return quick_sort(left) + center + quick_sort(right)
 
 organizedList = quick_sort(quickList)
-print (f"Lista organizada por Quick Sort \n{organizedList}")
+print (f"List sorted using Quick Sort: \n{organizedList}")

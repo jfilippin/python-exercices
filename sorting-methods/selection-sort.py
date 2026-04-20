@@ -1,7 +1,7 @@
 import random
 selecList = [random.randint(0, 100) for _ in range(20)]
 
-print(f"Lista à ser organizada: \n{selecList}")
+print(f"List to be sorted: \n{selecList}")
 
 def selection_sort(selecList):
     lenList = len(selecList)
@@ -20,4 +20,4 @@ def selection_sort(selecList):
     return selecList
     
 organizedList = selection_sort(selecList)
-print(f"Lista organizada por Selection Sort: \n{organizedList}")
+print(f"List sorted using Selection Sort: \n{organizedList}")

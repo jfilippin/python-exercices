@@ -1,7 +1,7 @@
 import random
 bubbleList = [random.randint(0, 100) for _ in range(20)]
 
-print(f"Lista à ser organizada por Bubble Sort: \n{bubbleList}")
+print(f"List to be sorted: \n{bubbleList}")
 
 def bubble_sort(bubbleList):
     if len(bubbleList) <= 1:
@@ -21,4 +21,4 @@ def bubble_sort(bubbleList):
             return bubbleList
         
 organizedList = bubble_sort(bubbleList)
-print(f"Lista organizada por Bubble Sort: \n{organizedList}")
+print(f"List sorted using Bubble Sort: \n{organizedList}")
